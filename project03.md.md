@@ -8,7 +8,7 @@ Some services may have to endure intensive modification of information of a spec
 For example, in the case of concert ticketing, thousands of users try to access a specific seat.  
 Faster response times are important for a better user experience.   
 Problem situation is as you see below [Table-1], the response time can delay by many times when congestion occurs(64).  
-![image](uploads/60d0ddf64a9f776d9df3fa8f82d752b8/image.png)  
+![image](https://user-images.githubusercontent.com/96645965/216049878-15744ca6-9f01-40a6-a94e-8281c5cc9879.png)
  [Table-1]
 #### [Table-1] analysis
 [Table-1] is experiment result to see how well bw-tree can withstand about huge amount of modifying element on a narrow range of keys.
@@ -104,5 +104,5 @@ entire key range is 2^20 and if give number is k, accessable key range is 0~(2^k
 
 ## Performance analysis of the new version.
 [Table2] shows that performance difference between old version and applied version.  
-![image](uploads/52040464b224af73e5c38681709713b2/image.png)  
+![image](https://user-images.githubusercontent.com/96645965/216049921-7d82db04-03f3-40b3-8ca7-34f1c4d63e6c.png)
 [Table2]   
