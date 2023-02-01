@@ -1,5 +1,7 @@
 After finish milestone 1, i try to implement new policy(1) for consolidation to prevent the conflcit caused by consolidate action.    
-But, due to my lack of implement skills and time, i choose to implement spliting leaf node option(2) which can be used by user who thinks that following workload will cause lots of conflict.   
+But i choose to implement spliting leaf node option(2) which can be used by user who thinks that following workload will cause lots of conflict.
+Because, estimated working hours for outdoor structural changes exceed deadline. 
+I know that implementing spliting leaf node option is not fundamentally good solution. But, ㅑt is meaningful to directly implement the solution and compare its performance.
 
 ## Problem Definition
 #### Problem situation
