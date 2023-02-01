@@ -1,6 +1,5 @@
 After finish milestone 1, i try to implement new policy(1) for consolidation to prevent the conflcit caused by consolidate action.    
 But, due to my lack of implement skills and time, i choose to implement spliting leaf node option(2) which can be used by user who thinks that following workload will cause lots of conflict.   
-First, i will explain about my implementaion(2). And then i will explain about implement failed design(1).
 
 ## Problem Definition
 #### Problem situation
