@@ -79,7 +79,7 @@ And other thread will access rest of the nodes.
   
   
 The table below shows the results of the experiment.  
-![image](uploads/7f83fb6bb9f065b64f412b142fbeed05/image.png)  
+![image](https://user-images.githubusercontent.com/96645965/216049477-b7a18648-7569-4ff4-8a50-4737c5de146b.png)
   
 
 ## Analysis for additional observation.
