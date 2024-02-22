@@ -1,4 +1,4 @@
-Recognizing the limitations of the strategy, I opted to implement "splitting leaf nodes". This caters to scenarios where users anticipate a significant amount of conflict due to high workloads, especially when internal structural changes might exceed the project's deadline. While I acknowledge that splitting leaf nodes is not a fundamental solution, its implementation and performance comparison offer valuable insights.
+I opted to implement "splitting leaf nodes". This is suitable for scenarios where users expect a significant amount of conflict due to high workloads, especially when internal structural changes may exceed project deadlines. While I acknowledge that splitting leaf nodes is not a fundamental solution, its implementation and performance comparison offer valuable insights.
 
 ## Problem Definition
 #### Problem situation
