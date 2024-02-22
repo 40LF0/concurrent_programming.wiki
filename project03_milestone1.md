@@ -15,7 +15,7 @@ Key values accessed by each thread have a uniform distribution of a specific key
 The table below shows the results of the experiment.  
   
 
-![image](uploads/39db3f6c1163ccd48a28e6d44f2fe64e/image.png)
+![화면 캡처 2022-11-19 191803](https://github.com/40LF0/concurrent_programming/assets/96645965/8d54a428-6a86-43be-a396-938bcc41229d)
 
 ## Analysis  
 #### Information we should know before proceeding.    
