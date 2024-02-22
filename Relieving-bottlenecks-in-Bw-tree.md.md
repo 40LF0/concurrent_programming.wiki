@@ -4,8 +4,8 @@ Recognizing the limitations of the strategy, I opted to implement "splitting lea
 #### Problem situation
 In services requiring intensive modification of specific key information, such as concert ticketing where thousands of users access a specific seat, response time becomes crucial for a satisfactory user experience. The issue is evident in [Table-1], where we see significant delays in response times when congestion occurs at 64 elements.
 ![image](https://user-images.githubusercontent.com/96645965/216049878-15744ca6-9f01-40a6-a94e-8281c5cc9879.png)
-[Table-1]
-#### [Table-1] analysis
+[Table1]
+#### [Table1] analysis
 This table presents experimental results examining the bw-tree's ability to handle a large number of modifications on a narrow key range. The experiment involved creating a bw-tree with 1,024x1,024 elements and having 20 threads each attempt to access a narrow range of keys 1,024x1,024 times. The operations included deleting and then inserting an element with a specific key. We measured the total time consumed and the success ratio of these access operations.
 
 #### Key Observations
@@ -28,6 +28,6 @@ I developed specific test cases in 'bwtree_test_density'.
 - BwtreeTest_density_with_exist_db_with_split_logic: Similar to the above but includes the split logic.
 
 ## Performance analysis
-[Table-2] shows the performance differences between the old and new versions, highlighting the efficacy of the split logic in managing key congestion. 
+[Table2] shows the performance differences between the old and new versions, highlighting the efficacy of the split logic in managing key congestion. 
 ![image](https://user-images.githubusercontent.com/96645965/216049921-7d82db04-03f3-40b3-8ca7-34f1c4d63e6c.png)
 [Table2]   
